@@ -1,0 +1,12 @@
+[project]
+name = "orbitlink"
+version = "0.1.0"
+description = "A local HTML link checker"
+requires-python = ">=3.9"
+
+[project.scripts]
+orbitlink = "orbitlink:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
